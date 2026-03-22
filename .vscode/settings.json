@@ -1,0 +1,13 @@
+{
+    "claudeCode.environmentVariables": [
+    {
+        "name": "ANTHROPIC_BASE_URL",
+        "value": "https://coding.dashscope.aliyuncs.com/apps/anthropic"
+    },
+    {
+        "name": "ANTHROPIC_API_KEY",
+        "value": "sk-sp-cff206db01684124ad490fad54a9d784"
+    }
+],
+"claudeCode.selectedModel": "qwen3.5-plus"
+}
